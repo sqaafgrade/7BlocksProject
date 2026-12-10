@@ -1,15 +1,14 @@
-// ============================================================
-// src/main.tsx
-// React 19 application mount entry point
-// ============================================================
-
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import React from 'react';
+import ReactDOM from 'react-dom/client';
 import App from './App';
-import './index.css';
+import { I18nProvider } from './lib/i18n';
+import './styles.css';
+import './upgrade.css';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <I18nProvider>
+      <App />
+    </I18nProvider>
+  </React.StrictMode>,
 );
