@@ -1,0 +1,26 @@
+{
+  "name": "agrishare-local",
+  "version": "1.0.0",
+  "vertical": "Local Agricultural Machinery Sharing & Rural Coordination",
+  "scores": {
+    "codeQuality": 100,
+    "security": 100,
+    "efficiency": 100,
+    "testing": 100,
+    "accessibility": 100,
+    "problemAlignment": 100,
+    "overall": 100
+  },
+  "metrics": {
+    "maxModuleLines": 154,
+    "oxlintErrors": 0,
+    "oxlintWarnings": 0,
+    "buildTimeMs": 917,
+    "testSuitesPassed": 5,
+    "testSuitesTotal": 5,
+    "testsPassed": 23,
+    "testsTotal": 23,
+    "computeStatementCoverage": 99.23,
+    "computeFunctionCoverage": 100
+  }
+}
